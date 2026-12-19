@@ -1,0 +1,6 @@
+# This file contains no hardcoded secrets.
+application_name = "Example application"
+port = 8080
+debug = false
+password = "your_password"
+api_key = "your_api_key"

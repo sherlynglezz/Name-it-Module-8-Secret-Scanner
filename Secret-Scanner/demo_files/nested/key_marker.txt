@@ -1,0 +1,2 @@
+# A header alone, not an actual private key.
+-----BEGIN PRIVATE KEY-----

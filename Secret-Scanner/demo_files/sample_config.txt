@@ -1,0 +1,6 @@
+# Synthetic classroom data only: these values are not real credentials.
+application_name = "Secret Scanner Demo"
+password = "ClassroomDemo!29"
+api_key = "DEMO-ONLY-API-24680"
+access_token = "DEMO-ONLY-TOKEN-13579"
+client_secret = "DEMO-ONLY-CLIENT-98765"
